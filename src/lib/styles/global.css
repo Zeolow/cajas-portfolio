@@ -1,0 +1,66 @@
+/* Global styles. Everything here is a starting point, change freely. */
+
+:root {
+	--font: 'Inter', system-ui, sans-serif;
+	--gutter: 1rem;
+	--columns: 4;
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	font-family: var(--font);
+	font-weight: 400;
+}
+
+body {
+	margin: 0;
+	padding: var(--gutter);
+}
+
+img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+h1 {
+	margin-top: 0;
+	font-weight: normal;
+	font-size: 1.6rem;
+
+}
+
+p {
+	font-size: 1rem;
+}
+
+a:link {
+	color: #aaa;
+	text-decoration: none;
+}
+a:visited {
+	color: #aaa;
+	text-decoration: none;
+}
+a:hover {
+	color:black;
+}
+
+/* Shared 4-column grid, used by the header, the landing page and the CV page.
+   On small screens it collapses to one column; adjust the breakpoint as you like. */
+.grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: var(--gutter);
+}
+
+@media (min-width: 900px) {
+	.grid {
+		grid-template-columns: repeat(var(--columns), 1fr);
+	}
+}
