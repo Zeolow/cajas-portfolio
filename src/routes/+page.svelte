@@ -20,7 +20,7 @@
 		<p>Caja</p>
 		<p>
 		<a href="mailto:caja.peters@googlemail.com">caja.peters@googlemail.com</a><br>
-		<a href="https://www.instagram.com/caja.peters/" target="_blank" rel="noopener noreferrer">Instagram</a>
+		<a href="https://www.instagram.com/caja.peters/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
 	</div>
 	<div>
 		<p>Teaching Assistant in the <a href="https://www.zhdk.ch/en/degree-programmes/design/masters-programme-in-design/ma-design-industrial-design" target="_blank" rel="noopener noreferrer">MA Industrial Design</a> together with <a href="https://www.wintdesignlab.de/projects" target="_blank" rel="noopener noreferrer">WINT Design Lab</a>

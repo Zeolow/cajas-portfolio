@@ -26,20 +26,33 @@
 	.entry {
 		align-items: start;
 	}
+	h1 {
+		margin-bottom: 0;
+	}
 
 	@media (min-width: 900px) {
+		/* rows have no gap: every :::images block is its own row, spaced with margin-bottom,
+		   so the intro can span all of them without empty gaps adding up */
+		.entry {
+			row-gap: 0;
+		}
+
 		.title {
 			grid-column: 1 / -1;
 			display: grid;
 			grid-template-columns: subgrid;
+			margin-bottom: var(--gutter);
 		}
 
 		.title h1 {
 			grid-column: 2 / -1;
 		}
 
+		/* spans the rows of all image blocks (up to 50), so it stays beside every one
+		   of them and stays sticky while you scroll through them */
 		.entry :global(.intro) {
 			grid-column: 1;
+			grid-row: 2 / span 50;
 			position: sticky;
 			top: var(--gutter);
 		}
@@ -53,6 +66,7 @@
 
 		.entry :global(.images) {
 			grid-column: 2 / -1;
+			margin-bottom: var(--gutter);
 		}
 	}
 </style>
