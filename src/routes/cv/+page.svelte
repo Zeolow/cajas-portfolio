@@ -31,11 +31,13 @@
 		<h1>Experience</h1>
 		<p>
 			Sep 2026 <br> 
-			Conducted the Workshop Bioregional Hacking, with Micha Baggenstos Zurich Design Week, CH
+			Conducted the Workshop Bioregional Hacking, with Micha Baggenstos 
+			Zurich Design Week, CH
 		</p>
 		<p>
 			Dec 2025<br>
-			Conducted the Workshop Deconstructing Design, with Karya Anliak und Madeleine Hykes Junior Design Research Conference, CH
+			Conducted the Workshop Deconstructing Design, with Karya Anliak und Madeleine Hykes 
+			Junior Design Research Conference, CH
 		</p>
 		<p>
 			Oct 2025<br>
@@ -43,7 +45,8 @@
 		</p>
 		<p>
 			May 2024<br>
-			Speaker at <a href="https://www.merz-akademie.de/veranstaltungen/nachhaltigkeit-und-designstudium/" target="_blank" rel="noopener noreferrer"><i>Sustainability...and?</i></a> MERZ Akademie, DE
+			Speaker at <a href="https://www.merz-akademie.de/veranstaltungen/nachhaltigkeit-und-designstudium/" target="_blank" rel="noopener noreferrer"><i>Sustainability...and?</i></a> 
+			MERZ Akademie, DE
 		</p>
 	</div>
 	<div>
@@ -51,16 +54,18 @@
 		<p>
 			Sep 2024—Jun 2026<br>
 			Zurich University of Arts, CH 
-			<a href="https://www.zhdk.ch/en/degree-programmes/design/masters-programme-in-design/ma-design-industrial-design" target="_blank" rel="noopener noreferrer">M.A. Major Industrial Design</a>, 
+			<a href="https://www.zhdk.ch/en/degree-programmes/design/masters-programme-in-design/ma-design-industrial-design" target="_blank" rel="noopener noreferrer">MA Major Industrial Design</a>, 
 			Minor in Experimental Interaction & Biological Co-Creation
 		</p>
 		<p>
 			Jun 2025<br>
-			Shared Campus, Summer School On Extractive Ecologies and Ecological Resonances, GR
+			Shared Campus, Summer School 
+			"On Extractive Ecologies and Ecological Resonances", GR
 		</p>
 		<p>
 			Mar—Jul 2024<br>
-			Pforzheim University of Design, DE Single Subject Courses
+			Single Subject Courses
+			Pforzheim University of Design, DE 
 		</p>
 		<p>
 			Jan—Jun 2024<br>
@@ -70,22 +75,26 @@
 		</p>
 		<p>
 			2019—2024 <br>
-			Pforzheim University of Design, DE B.A. Industrial Design
+			Pforzheim University of Design, DE 
+			BA Industrial Design
 		</p>
 		<p>
 			Aug 2022—Jan 2023<br>
-			Umeå Institute of Design, SE Exchange studies
+			Umeå Institute of Design, SE 
+			Exchange studies, BFA Industrial Design
 		</p>
 		<p>
 			2018<br>
-			Pforzheim University of Design, DE Prestudy Program KATAPULT
+			Pforzheim University of Design, DE 
+			Prestudy Program KATAPULT
 		</p>
 	</div><div>
 		<h1>Exhibitions</h1>
 		<p>
 			Sep 2026<br>
 			Swissnex, New York Climate Week. <a href="https://swissnex.org/boston/event/assembly-punch-prize/?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener noreferrer"><i>Assembly</i></a>. 
-			Speaker and Exhibitor MA Thesis, Tooling to Regenerate
+			Speaker and Exhibitor 
+			MA Thesis, Tooling to Regenerate
 		</p>
 		<p>
 		Sep 2026<br>

@@ -18,15 +18,21 @@
 		<p>Central is the development of tools for a new material culture, as a method to reorient design itself as a regenerative force. In order for it to serve as a framework to create genuinely resilient, equitable, environmtally attuned pathways.</p>
 		<p>Feel free to reach out with any questions, comments and thoughts you would like to share. I'm happy to hear from you!</p>
 		<p>Caja</p>
+		<p>
 		<a href="mailto:caja.peters@googlemail.com">caja.peters@googlemail.com</a><br>
 		<a href="https://www.instagram.com/caja.peters/" target="_blank" rel="noopener noreferrer">Instagram</a>
 	</div>
 	<div>
-		<p>Teaching Assistant in the <a href="https://www.zhdk.ch/en/degree-programmes/design/masters-programme-in-design/ma-design-industrial-design" target="_blank" rel="noopener noreferrer">MA Industrial Design</a> together with <a href="https://www.wintdesignlab.de/projects" target="_blank" rel="noopener noreferrer">WINT Design Lab</a> Zurich University of Arts, CH</p>
-		<p>Exhibition Organisation and Curation <a href="https://materialarchiv.ch/de/ma:event_63878323-9c52-4069-996e-eb05b114c38a?type=all" target="_blank" rel="noopener noreferrer">What is Material?</a>, and Archiving Work Material-Archiv, ZHdK, CH </p>
-		<p>M.A. Major Industrial Design, Minor in Experimental Interaction & Biological Co-Creation Zurich University of Arts, CH </p>
-		<p>Digital Communication & Website Kaufhaus Peters GmbH, DE </p>
-		<p>Intern and Employee in Product Design, Development, and Brand Building act‘ble GmbH, DE</p>
+		<p>Teaching Assistant in the <a href="https://www.zhdk.ch/en/degree-programmes/design/masters-programme-in-design/ma-design-industrial-design" target="_blank" rel="noopener noreferrer">MA Industrial Design</a> together with <a href="https://www.wintdesignlab.de/projects" target="_blank" rel="noopener noreferrer">WINT Design Lab</a>
+			 Zurich University of Arts, CH</p>
+		<p>Exhibition Organisation and Curation <a href="https://materialarchiv.ch/de/ma:event_63878323-9c52-4069-996e-eb05b114c38a?type=all" target="_blank" rel="noopener noreferrer">What is Material?</a>, and Archiving Work 
+			Material-Archiv, ZHdK, CH </p>
+		<p>MA Major Industrial Design, Minor in Experimental Interaction & Biological Co-Creation 
+			Zurich University of Arts, CH </p>
+		<p>Digital Communication & Website 
+			Kaufhaus Peters GmbH, DE </p>
+		<p>Intern and Employee in Product Design, Development, and Brand Building 
+			act‘ble GmbH, DE</p>
 	</div>
 	<div>
 		{#each projects as entry (entry.slug)}
