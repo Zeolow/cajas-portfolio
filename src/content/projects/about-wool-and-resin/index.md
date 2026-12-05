@@ -11,7 +11,7 @@ The two regionally specific resources, sheep wool and pine resin are associated 
 
 Short Project / Feb 2026
 Zurich University of the Arts, CH
-Study Module: Emergent Matter \n
+Study Module: Emergent Matter
 
 Experimental Material Study
 Processing Methods
@@ -29,7 +29,6 @@ In Collaboration with Franziska Kerber and Tjard Tensfeldt
 :::images
 
 <!-- Add images here, e.g. ![Description](./01.jpg) with 01.jpg in this folder -->
-![description](./DSC00120.jpg)
 ![description](./DSC00144.jpg)
 ![description](./Frame%208.png)
 ![description](./wr_woolandresin02.jpg)

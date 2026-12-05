@@ -6,12 +6,65 @@ order: 50
 
 :::intro
 
-Introduction text.
+Bacterial Filamentation as a regenerative design
+research project envisions a future in which
+circular materials are bio-manufactured with
+a minimal consumption of resources by living
+organisms, thereby counteracting the overuse
+of planetary resources.
+In an automated process, a yarn-like filament
+made from bacterial cellulose is fermented,
+harvested, washed, dried and wound up. The
+filament can be used to produce textiles, which
+have been explored through weaving and show
+potential areas of applications—reinforcements,
+upper materials, soles, but also any type of
+textile is thereby envisioned. Adding natural
+colourants to the fermentation process creates
+vibrant colours and expands the possibilities to
+design and rethink the common dyeing process.
+Re-imagining the production of textile fibres by
+fermenting cellulose from bacteria in order to
+reduce reliance on monocultures, deforestation
+and oil production. A machine is built to automa-
+tely filament bacterial cellulose in a micro-scale,
+and envision the scalability of the biofabrication.
+
+
+Bachelor‘s Thesis / OCT 2024 - FEB 2024
+Pforzheim School of Design, Germany
+
+BIOFABRICATION
+BACTERIAL WEAVING
+BIOLOGICAL CO-CREATION
+
+Mentored by:
+Prof. Simone Sommer
+Prof. Manuel Aydt
 
 :::
 
 :::images
 
 <!-- Add images here, e.g. ![Description](./01.jpg) with 01.jpg in this folder -->
+![description](./bf_automation-machine.png)
+
+
+![description](./bf_exhibition-AKT2025.png)
+
+![description](./bf_exhibition-ARS2025.png)
+
+
+![description](./bf_automation-machineparts.png)
+![description](./bf_scan-templates.png)
+
+
+![description](./bf_growing-template.png)
+![description](./bf_wd-weave.png)
+
+![description](./bf_wd-basketweave.png)
+![description](./bf_wd-dye.jpeg)
+
+![description](./Filamentation%20Process-10.jpg)
 
 :::
