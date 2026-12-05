@@ -5,23 +5,54 @@
 <section class="grid">
 	<div>
 		<h1>Work</h1>
-		<p>Jul 2026—Jun 2027 <br> Exhibition Organisation and Curation What is Material?, and Archiving Work Material-Archiv, ZHdK, CH</p>
-		<p>Oct—Nov 2026 <br> Teaching Assistant in the MA Industrial Design together with WINT Design Lab Zurich University of Arts, CH</p>
-		<p>Nov 2022—ongoing <br> Digital Communication & Website Kaufhaus Peters GmbH, DE </p>
-		<p>Mar 2021—Nov 2022<br> Intern and Employee in Product Design, Development, and Brand Building act‘ble GmbH, DE</p>
+		<p>
+			Jul 2026—Jun 2027 <br> 
+			Exhibition Organisation and Curation 
+			<a href="https://materialarchiv.ch/de/ma:event_63878323-9c52-4069-996e-eb05b114c38a?type=all" target="_blank" rel="noopener noreferrer">What is Material?</a>, 
+			and Archiving Work <a href="https://materialarchiv.ch/de?type=all" target="_blank" rel="noopener noreferrer">Material-Archiv</a>, 
+			ZHdK, CH
+		</p>
+		<p>
+			Oct—Nov 2026 <br> 
+			Teaching Assistant in the <a href="https://www.zhdk.ch/en/degree-programmes/design/masters-programme-in-design/ma-design-industrial-design" target="_blank" rel="noopener noreferrer">MA Industrial Design</a> 
+			together with <a href="http://wintdesignlab.de" target="_blank" rel="noopener noreferrer">WINT Design Lab</a> 
+			Zurich University of Arts, CH
+		</p>
+		<p>
+			Nov 2022—ongoing <br> 
+			Digital Communication & Website Kaufhaus Peters GmbH, DE 
+		</p>
+		<p>
+			Mar 2021—Nov 2022<br> 
+			Intern and Employee in Product Design, 
+			Development, and Brand Building <a href="https://www.actble.de/?srsltid=AY6E962fwf-cxAalwjDy-I_L2onJQQP5qrWEDYBsOed97_8ZoBAvTfXx" target="_blank" rel="noopener noreferrer">act‘ble GmbH</a>, DE
+		</p>
 		<br><br>
 		<h1>Experience</h1>
-		<p>Sep 2026 <br> Conducted the Workshop Bioregional Hacking, with Micha Baggenstos Zurich Design Week, CH</p>
-		<p>Dec 2025<br>Conducted the Workshop Deconstructing Design, with Karya Anliak und Madeleine Hykes Junior Design Research Conference, CH</p>
-		<p>Oct 2025<br>Guest Lecturer at KATAPULT Pforzheim University of Design, DE</p>
-		<p>May 2024<br>Speaker at Sustainability...and? MERZ Akademie, DE</p>
+		<p>
+			Sep 2026 <br> 
+			Conducted the Workshop Bioregional Hacking, with Micha Baggenstos Zurich Design Week, CH
+		</p>
+		<p>
+			Dec 2025<br>
+			Conducted the Workshop Deconstructing Design, with Karya Anliak und Madeleine Hykes Junior Design Research Conference, CH
+		</p>
+		<p>
+			Oct 2025<br>
+			Guest Lecturer at KATAPULT Pforzheim University of Design, DE
+		</p>
+		<p>
+			May 2024<br>
+			Speaker at <a href="https://www.merz-akademie.de/veranstaltungen/nachhaltigkeit-und-designstudium/" target="_blank" rel="noopener noreferrer"><i>Sustainability...and?</i></a> MERZ Akademie, DE
+		</p>
 	</div>
 	<div>
 		<h1>Education</h1>
-
 		<p>
 			Sep 2024—Jun 2026<br>
-			Zurich University of Arts, CH M.A. Major Industrial Design, Minor in Experimental Interaction & Biological Co-Creation
+			Zurich University of Arts, CH 
+			<a href="https://www.zhdk.ch/en/degree-programmes/design/masters-programme-in-design/ma-design-industrial-design" target="_blank" rel="noopener noreferrer">M.A. Major Industrial Design</a>, 
+			Minor in Experimental Interaction & Biological Co-Creation
 		</p>
 		<p>
 			Jun 2025<br>
@@ -33,7 +64,9 @@
 		</p>
 		<p>
 			Jan—Jun 2024<br>
-			Participant at the Research Program Local Bio-Based Materials The Material Way and Natural Materials Studio, DK
+			Participant at the Research Program 
+			<a href="https://thematerialway.com/about" target="_blank" rel="noopener noreferrer">Local Bio-Based Materials </a>
+			The Material Way and Natural Materials Studio, DK
 		</p>
 		<p>
 			2019—2024 <br>
@@ -51,48 +84,59 @@
 		<h1>Exhibitions</h1>
 		<p>
 			Sep 2026<br>
-			Swissnex, New York Climate Week. Assembly. Speaker and Exhibitor MA Thesis, Tooling to Regenerate
+			Swissnex, New York Climate Week. <a href="https://swissnex.org/boston/event/assembly-punch-prize/?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener noreferrer"><i>Assembly</i></a>. 
+			Speaker and Exhibitor MA Thesis, Tooling to Regenerate
 		</p>
-<p>
-Sep 2026<br>
-
-Zurich Design Week, Material Argumets
-
-MA Thesis, Tooling to Regenerate
-</p>
-
-<p>
-May—Sep 2026<br>
-
-Museum für Gestaltung, Zürich CH.
- Pling! Sound and Design
-
-Project, Shaking Tree Memories.
-With Luca Somm and Victoria Papagni
-</p>
-
-<p>
-Oct—Dec 2025<br>
-
-A.K.T., Pforzheim, DE. Future Narratives
-BA Thesis, Bacterial Filamentation
-</p>
-<p>
-Sep 2025 <br>
-
-ARS Electronica, Linz, AT. Panic Yes/No
- BA Thesis, Bacterial Filamentation
-</p>
-
-<p>
-Jun 2024<br>
-
-3 Days of Design, Copenhagen, DK
- Project, Immaterial Formings
-</p>
+		<p>
+		Sep 2026<br>
+		Zurich Design Week, <a href="https://2026.designweeks.ch/en/events/2681-material-arguments#newsletter" target="_blank" rel="noopener noreferrer">Material Argumets</a>
+		MA Thesis, Tooling to Regenerate
+		</p>
+		<p>
+		May—Sep 2026<br>
+		Museum für Gestaltung, Zürich CH.
+		<a href="https://museum-gestaltung.ch/en/exhibition/pling-sound-and-design" target="_blank" rel="noopener noreferrer">Pling! Sound and Design</a>
+		Project, Shaking Tree Memories.
+		With Luca Somm and Victoria Papagni
+		</p>
+		<p>
+		Oct—Dec 2025<br>
+		<a href="https://akate.de/future-narratives/" target="_blank" rel="noopener noreferrer">A.K.T., Pforzheim, DE. Future Narratives</a>
+		BA Thesis, Bacterial Filamentation
+		</p>
+		<p>
+		Sep 2025 <br>
+		<a href="https://ars.electronica.art/panic/en/view/future-narratives-21438ddb450c81d6adc6ebd1e9ba55f9/" target="_blank" rel="noopener noreferrer">ARS Electronica, Linz, AT.<i> Panic Yes/No</i></a>
+		BA Thesis, Bacterial Filamentation
+		</p>
+		<p>
+		Jun 2024<br>
+		3 Days of Design, Copenhagen, DK
+		Project, Immaterial Formings
+		</p>
 		<p></p>
 	</div><div>
 		<h1>Awards</h1>
-		<p></p>
+		<p>Jun 2026<br>
+		<a href="https://design.zhdk.ch/diplom-2026/punch-prize/" target="_blank" rel="noopener noreferrer">REFRESH x Punch Prize</a>
+		MA Thesis, Tooling to Regenerate
+		</p>
+		<p>
+		2024—2026<br>
+		Excellence Scholarship ZHdK
+		Zurich University of Arts, CH
+		</p>
+		<p>
+		Jun 2024<br>
+		Award / Förderpreis,
+		Rolf-Scheuermann-Stiftung, DE
+		BA Thesis, Bacterial Filamentation
+		</p>
+		<p>
+		Jun 2024<br>
+		Research Excellence Award,
+		Institute for Applied Sciences, DE
+		BA Thesis, Bacterial Filamentation
+		</p>
 	</div>
 </section>
