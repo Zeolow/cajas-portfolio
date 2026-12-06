@@ -64,6 +64,21 @@ a:hover {
 	color:black;
 }
 
+.figure {
+	margin: 0;
+	position: relative;
+}
+
+/* the credit text */
+.figure-caption {
+	position: absolute;
+	left: 0.5rem;
+	bottom: 0.35rem;
+	color: #fff;
+	mix-blend-mode: difference;
+	font-size: 1rem;
+}
+
 /* Shared 4-column grid, used by the header, the landing page and the CV page.
    On small screens it collapses to one column; adjust the breakpoint as you like. */
 .grid {

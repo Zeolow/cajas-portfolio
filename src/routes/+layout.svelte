@@ -23,7 +23,7 @@
 <main>
 	{@render children()}
 </main>
-
+	
 {#if page.route.id == '/'}
 	<footer>
 		<a href="mailto:caja.peters@googlemail.com">caja.peters@googlemail.com</a><br>

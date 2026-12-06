@@ -28,7 +28,10 @@ In Collaboration with [Franziska Kerber](https://www.instagram.com/kerber.franzi
 
 :::images
 <!-- Add images here, e.g. ![Description](./01.jpg) with 01.jpg in this folder -->
+:::figure[Photo: Jane Doe]
 ![description](./Frame%208.png)
+:::
+
 :::
 
 :::images(layout=2)
