@@ -39,7 +39,6 @@ Fiona Raby & Anthony Dunne
 ![Description](./Felting%20Device-6.jpg)
 ![Description](./Colloquium_Figma-9.jpg)
 ![Description](./Colloquium_Figma-42.jpg)
-![Description](./NotSoOfficialBewerbungsfoto.png)
 
 ![Description](./Colloquium_Figma-4.jpg)
 ![Description](./Caja1.png)

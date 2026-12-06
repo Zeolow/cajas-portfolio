@@ -11,17 +11,17 @@ The two regionally specific resources, sheep wool and pine resin are associated 
 
 Short Project / Feb 2026
 Zurich University of the Arts, CH
-Study Module: Emergent Matter
+Study Module: [Emergent Matter](https://industrialdesign.zhdk.ch/studium/ma-major-kurse/3-semester/studio/)
 
 Experimental Material Study
 Processing Methods
 Design Exploration
 
 Mentored by:
-WINT Design Lab
+[WINT Design Lab](https://www.wintdesignlab.de)
 Felix Rasehorn and Robin Hoske
 
-In Collaboration with Franziska Kerber and Tjard Tensfeldt
+In Collaboration with Franziska Kerber and [Tjard Tensfeldt](https://tjard-tensfeldt.de)
 
 
 :::
