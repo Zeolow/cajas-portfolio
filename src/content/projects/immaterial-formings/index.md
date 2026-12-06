@@ -17,20 +17,18 @@ The results were exhibited during the 3Days of Design in Copenhagen.
 Later this project became part of a course on curation, led by Matylda Krzykowski and was exhibited during the yearly WIP Show of the MA Industrial Design at the Zurich University of Arts, CH.
 
 
-Independent Material Studies / Jan — Jun 2024
-International Program, Local Bio-Based Materials
+Material Studies [Local Bio-Based Materials](https://thematerialway.com/exhibitions) / Jan — Jun 2024
 The Material Way, Copenhagn, DK
 
 Mentored by:
-Bonnie Hvillum
+[Bonnie Hvillum](https://naturalmaterialstudio.com/info)
 
 
-Scenography Course / Dec 2024
+[Scenography Course](https://industrialdesign.zhdk.ch/studium/ma-major-kurse/3-semester/wip-show/) / Dec 2024
 Zurich University of the Arts, CH
-MA Major Industrial Design
 
 Mentored by:
-Matylda Krzykowski
+[Matylda Krzykowski](https://matyldakrzykowski.com)
 
 
 DECONSTRUCTION OF SUPPLY CHAINS
@@ -43,17 +41,24 @@ ATTUNED PRACTISES
 
 <!-- Add images here, e.g. ![Description](./01.jpg) with 01.jpg in this folder -->
 ![Description](./if_intro.jpg)
+:::
 
+:::images(layout=2)
 ![Description](./if_04.JPG)
 ![Description](./if_01.JPG)
+:::
 
+:::images(layout=2)
 ![Description](./if_03.JPG)
 ![Description](./if_02.JPG)
+:::
 
+:::images(layout=2)
 ![Description](./if_exhibition-3daysofdesign.JPG)
 ![Description](./if_exhibition-zhdk.JPG)
+:::
 
+:::images(layout=2)
 ![Description](./if_resources-graph.png)
 ![Description](./if_resources-list.png)
-
 :::

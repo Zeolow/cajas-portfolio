@@ -21,19 +21,14 @@ Mentored by:
 [WINT Design Lab](https://www.wintdesignlab.de)
 Felix Rasehorn and Robin Hoske
 
-In Collaboration with Franziska Kerber and [Tjard Tensfeldt](https://tjard-tensfeldt.de)
+In Collaboration with [Franziska Kerber](https://www.instagram.com/kerber.franziska/) and [Tjard Tensfeldt](https://tjard-tensfeldt.de)
 
 
 :::
 
 :::images
 <!-- Add images here, e.g. ![Description](./01.jpg) with 01.jpg in this folder -->
-![description](./DSC00144.jpg)
 ![description](./Frame%208.png)
-![description](./wr_woolandresin02.jpg)
-![description](./wr_woolandresin03.jpg)
-![description](./wr_woolthroughresin01.jpg)
-![description](./wr_woolthroughresin03.jpg)
 :::
 
 :::images(layout=2)
@@ -41,8 +36,12 @@ In Collaboration with Franziska Kerber and [Tjard Tensfeldt](https://tjard-tensf
 ![description](./wr_woolandresin03.jpg)
 :::
 
-:::images(layout=3)
-![description](./wr_woolandresin03.jpg)
+:::images(layout=2)
 ![description](./wr_woolthroughresin01.jpg)
 ![description](./wr_woolthroughresin03.jpg)
+:::
+
+:::images(layout=2)
+![description](./wr_woolandresin02.jpg)
+![description](./wr_woolandresin03.jpg)
 :::

@@ -24,29 +24,38 @@ Mentored by:
 Prof. Simone Sommer
 Prof. Manuel Aydt
 
+Awarded with:
+Förderpreis, Rolf-Scheuermann-Stiftung, DE
+Research Excellence Award, Institute for Applied Sciences, DE
+
 :::
 
 :::images
 
 <!-- Add images here, e.g. ![Description](./01.jpg) with 01.jpg in this folder -->
 ![description](./bf_automation-machine.png)
+:::
 
-
+:::images(layout=2)
 ![description](./bf_exhibition-AKT2025.png)
-
 ![description](./bf_exhibition-ARS2025.png)
+:::
 
-
+:::images(layout=2)
 ![description](./bf_automation-machineparts.png)
 ![description](./bf_scan-templates.png)
+:::
 
-
+:::images(layout=2)
 ![description](./bf_growing-template.png)
 ![description](./bf_wd-weave.png)
+:::
 
+:::images(layout=2)
 ![description](./bf_wd-basketweave.png)
 ![description](./bf_wd-dye.jpeg)
+:::
 
+:::images
 ![description](./Filamentation%20Process-10.jpg)
-
 :::

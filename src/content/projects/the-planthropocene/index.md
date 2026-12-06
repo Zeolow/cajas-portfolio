@@ -22,24 +22,26 @@ DIEGETIC PROTOTYPING
 TREND FORECASTING
 
 Mentored by:
-Lukas Franciszkiewicz
+[Lukas Franciszkiewicz](https://frnkwz.de)
 Priscille Jotzu
 
 In collaboration with Brenda Offe
 
 :::
 
-:::images
+:::images(layout=2)
 
 <!-- Add images here, e.g. ![Description](./01.jpg) with 01.jpg in this folder -->
 ![Description](./Planthropocene_Presentation-1.png)
 ![Description](./Planthropocene_Presentation-3-1.png)
+:::
 
+:::images(layout=2)
 ![Description](./tp_collage01.png)
 ![Description](./tp_collage02.png)
+:::
 
+:::images(layout=2)
 ![Description](./tp_collage03.png)
 ![Description](./tp_exhibition.png)
-
-
 :::
