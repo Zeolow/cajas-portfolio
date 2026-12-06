@@ -65,4 +65,10 @@
 	header {
 		margin-bottom: 6rem;
 	}
+
+	@media (max-width: 899px) {
+		h1 {
+			margin-block: 0;
+		}
+	}
 </style>
