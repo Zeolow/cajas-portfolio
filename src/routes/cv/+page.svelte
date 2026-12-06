@@ -107,23 +107,23 @@
 		</p>
 		<p>
 			Sep 2026<br>
-			Zurich Design Week, <a href="https://2026.designweeks.ch/en/events/2681-material-arguments#newsletter" target="_blank" rel="noopener noreferrer">Material Argumets</a><br>
+			Zurich Design Week, CH. <a href="https://2026.designweeks.ch/en/events/2681-material-arguments#newsletter" target="_blank" rel="noopener noreferrer">Material Argumets</a><br>
 			MA Thesis, Tooling to Regenerate
 		</p>
 		<p>
 			May–Sep 2026<br>
 			Museum für Gestaltung, Zürich CH.<br>
-			<a href="https://museum-gestaltung.ch/en/exhibition/pling-sound-and-design" target="_blank" rel="noopener noreferrer">Pling! Sound and Design</a><br>
+			<a href="https://museum-gestaltung.ch/en/exhibition/pling-sound-and-design" target="_blank" rel="noopener noreferrer"> Pling! Sound and Design</a><br>
 			Project, Shaking Tree Memories, with Luca Somm and Victoria Papagni
 		</p>
 		<p>
 			Oct–Dec 2025<br>
-			A.K.T., Pforzheim, DE.<a href="https://akate.de/future-narratives/" target="_blank" rel="noopener noreferrer">Future Narratives</a><br>
+			A.K.T., Pforzheim, DE.<a href="https://akate.de/future-narratives/" target="_blank" rel="noopener noreferrer"> Future Narratives</a><br>
 			BA Thesis, Bacterial Filamentation
 		</p>
 		<p>
 			Sep 2025 <br>
-			ARS Electronica, Linz, AT.<a href="https://ars.electronica.art/panic/en/view/future-narratives-21438ddb450c81d6adc6ebd1e9ba55f9/" target="_blank" rel="noopener noreferrer">Panic Yes/No</a><br>
+			ARS Electronica, Linz, AT.<a href="https://ars.electronica.art/panic/en/view/future-narratives-21438ddb450c81d6adc6ebd1e9ba55f9/" target="_blank" rel="noopener noreferrer"> Panic Yes/No</a><br>
 			BA Thesis, Bacterial Filamentation
 		</p>
 		<p>
