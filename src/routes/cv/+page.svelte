@@ -94,60 +94,67 @@
 	</div><div>
 		<h1>Exhibitions</h1>
 		<p>
+			Oct 2026<br>
+			Material Archiv. <br>
+			<a href="https://materialarchiv.ch/de/ma:event_63878323-9c52-4069-996e-eb05b114c38a?type=all" target="_blank" rel="noopener noreferrer"><i>What is Material?</i></a>. Exhibitor and Curator <br>
+			Project, Brototyp & Backstein
+		</p>
+		<p>
 			Sep 2026<br>
 			Swissnex, New York Climate Week. <br>
 			<a href="https://swissnex.org/boston/event/assembly-punch-prize/?utm_source=ig&utm_medium=social&utm_content=link_in_bio" target="_blank" rel="noopener noreferrer"><i>Assembly</i></a>. Speaker and Exhibitor <br>
 			MA Thesis, Tooling to Regenerate
 		</p>
 		<p>
-		Sep 2026<br>
-		Zurich Design Week, <a href="https://2026.designweeks.ch/en/events/2681-material-arguments#newsletter" target="_blank" rel="noopener noreferrer">Material Argumets</a><br>
-		MA Thesis, Tooling to Regenerate
+			Sep 2026<br>
+			Zurich Design Week, <a href="https://2026.designweeks.ch/en/events/2681-material-arguments#newsletter" target="_blank" rel="noopener noreferrer">Material Argumets</a><br>
+			MA Thesis, Tooling to Regenerate
 		</p>
 		<p>
-		May–Sep 2026<br>
-		Museum für Gestaltung, Zürich CH.<br>
-		<a href="https://museum-gestaltung.ch/en/exhibition/pling-sound-and-design" target="_blank" rel="noopener noreferrer">Pling! Sound and Design</a><br>
-		Project, Shaking Tree Memories, with Luca Somm and Victoria Papagni
+			May–Sep 2026<br>
+			Museum für Gestaltung, Zürich CH.<br>
+			<a href="https://museum-gestaltung.ch/en/exhibition/pling-sound-and-design" target="_blank" rel="noopener noreferrer">Pling! Sound and Design</a><br>
+			Project, Shaking Tree Memories, with Luca Somm and Victoria Papagni
 		</p>
 		<p>
-		Oct–Dec 2025<br>
-		A.K.T., Pforzheim, DE.<a href="https://akate.de/future-narratives/" target="_blank" rel="noopener noreferrer">Future Narratives</a><br>
-		BA Thesis, Bacterial Filamentation
+			Oct–Dec 2025<br>
+			A.K.T., Pforzheim, DE.<a href="https://akate.de/future-narratives/" target="_blank" rel="noopener noreferrer">Future Narratives</a><br>
+			BA Thesis, Bacterial Filamentation
 		</p>
 		<p>
-		Sep 2025 <br>
-		ARS Electronica, Linz, AT.<a href="https://ars.electronica.art/panic/en/view/future-narratives-21438ddb450c81d6adc6ebd1e9ba55f9/" target="_blank" rel="noopener noreferrer">Panic Yes/No</a><br>
-		BA Thesis, Bacterial Filamentation
+			Sep 2025 <br>
+			ARS Electronica, Linz, AT.<a href="https://ars.electronica.art/panic/en/view/future-narratives-21438ddb450c81d6adc6ebd1e9ba55f9/" target="_blank" rel="noopener noreferrer">Panic Yes/No</a><br>
+			BA Thesis, Bacterial Filamentation
 		</p>
 		<p>
-		Jun 2024<br>
-		<a herf="https://thematerialway.com/exhibitions" target="_blank" rel="noopener noreferrer">3 Days of Design</a>, Copenhagen, DK<br>
-		Project, Immaterial Formings
+			Jun 2024<br>
+			<a herf="https://thematerialway.com/exhibitions" target="_blank" rel="noopener noreferrer">3 Days of Design</a>, Copenhagen, DK<br>
+			Project, Immaterial Formings
 		</p>
 		<p></p>
 	</div><div>
 		<h1>Awards</h1>
-		<p>Jun 2026<br>
-		<a href="https://design.zhdk.ch/diplom-2026/punch-prize/" target="_blank" rel="noopener noreferrer">REFRESH x Punch Prize</a><br>
-		MA Thesis, Tooling to Regenerate
+		<p>
+			Jun 2026<br>
+			<a href="https://design.zhdk.ch/diplom-2026/punch-prize/" target="_blank" rel="noopener noreferrer">REFRESH x Punch Prize</a><br>
+			MA Thesis, Tooling to Regenerate
 		</p>
 		<p>
-		2024–2026<br>
-		Excellence Scholarship ZHdK<br>
-		Zurich University of Arts, CH
+			2024–2026<br>
+			Excellence Scholarship ZHdK<br>
+			Zurich University of Arts, CH
 		</p>
 		<p>
-		Jun 2024<br>
-		Award / Förderpreis,<br>
-		Rolf-Scheuermann-Stiftung, DE<br>
-		BA Thesis, Bacterial Filamentation
+			Jun 2024<br>
+			Award / Förderpreis,<br>
+			Rolf-Scheuermann-Stiftung, DE<br>
+			BA Thesis, Bacterial Filamentation
 		</p>
 		<p>
-		Jun 2024<br>
-		Research Excellence Award,<br>
-		Institute for Applied Sciences, DE<br>
-		BA Thesis, Bacterial Filamentation
+			Jun 2024<br>
+			Research Excellence Award,<br>
+			Institute for Applied Sciences, DE<br>
+			BA Thesis, Bacterial Filamentation
 		</p>
 	</div>
 </section>
