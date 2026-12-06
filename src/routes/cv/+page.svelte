@@ -7,15 +7,14 @@
 		<h1>Work</h1>
 		<p>
 			Jul 2026–Jun 2027 <br> 
-			Exhibition Organisation and Curation 
+			Exhibition Curation and Organisation 
 			<a href="https://materialarchiv.ch/de/ma:event_63878323-9c52-4069-996e-eb05b114c38a?type=all" target="_blank" rel="noopener noreferrer">What is Material?</a>, 
 			and Archiving Work <br>
-			<a href="https://materialarchiv.ch/de?type=all" target="_blank" rel="noopener noreferrer">Material-Archiv</a>, 
-			ZHdK, CH
+			<a href="https://materialarchiv.ch/de?type=all" target="_blank" rel="noopener noreferrer">Material-Archiv</a>, ZHdK, CH
 		</p>
 		<p>
 			Oct–Nov 2026 <br> 
-			Teaching Assistant in the <a href="https://www.zhdk.ch/en/degree-programmes/design/masters-programme-in-design/ma-design-industrial-design" target="_blank" rel="noopener noreferrer">MA Industrial Design</a> 
+			Teaching Assistant in the MA Industrial Design Module <a href="https://www.zhdk.ch/en/degree-programmes/design/masters-programme-in-design/ma-design-industrial-design" target="_blank" rel="noopener noreferrer">Emergent Matter</a> 
 			together with <a href="http://wintdesignlab.de" target="_blank" rel="noopener noreferrer">WINT Design Lab</a> <br>
 			Zurich University of Arts, CH
 		</p>
@@ -34,17 +33,18 @@
 		<h1>Experience</h1>
 		<p>
 			Sep 2026 <br> 
-			Conducted the Workshop Bioregional Hacking, with Micha Baggenstos <br>
+			Conducted the Workshop <a href="https://industrialdesign.zhdk.ch/studium/events/workshop-bioregional-hacking-zurich-design-weeks/" target="_blank" rel="noopener noreferrer">Bioregional Hacking</a>, together with Micha Baggenstos <br>
 			Zurich Design Week, CH
 		</p>
 		<p>
 			Dec 2025<br>
-			Conducted the Workshop Deconstructing Design, with Karya Anliak und Madeleine Hykes <br>
+			Conducted the Workshop <a href="https://junior-research.ch/conference/junior-design-research-conference-2025-preview" target="_blank" rel="noopener noreferrer">Deconstructing Design</a>, together with Karya Anliak und Madeleine Hykes <br>
 			Junior Design Research Conference, CH
 		</p>
 		<p>
 			Oct 2025<br>
-			Guest Lecturer at KATAPULT Pforzheim University of Design, DE
+			Guest Lecturer at KATAPULT <br>
+			Pforzheim University of Design, DE
 		</p>
 		<p>
 			May 2024<br>
@@ -56,14 +56,15 @@
 		<h1>Education</h1>
 		<p>
 			Sep 2024–Jun 2026<br>
-			Zurich University of Arts, CH <br>
 			<a href="https://www.zhdk.ch/en/degree-programmes/design/masters-programme-in-design/ma-design-industrial-design" target="_blank" rel="noopener noreferrer">MA Major Industrial Design</a>, <br>
-			Minor in Experimental Interaction & <a href="https://material.zhdk.ch" Co-Creation target="_blank" rel="noopener noreferrer">Biological Co-Creation</a>
+			Minor in Experimental Interaction & <a href="https://material.zhdk.ch" Co-Creation target="_blank" rel="noopener noreferrer">Biological Co-Creation</a> <br>
+			Zurich University of Arts, CH
 		</p>
 		<p>
 			Jun 2025<br>
-			Shared Campus, <a href="https://shared-campus.com/summer-school-2026/" target="_blank" rel="noopener noreferrer">Summer School</a><br>
-			"On Extractive Ecologies and Ecological Resonances", GR
+			<a href="https://shared-campus.com/summer-school-2026/" target="_blank" rel="noopener noreferrer">Summer School</a> 
+			"On Extractive Ecologies and Ecological Resonances" in Greece <br>
+			Shared Campus, CH
 		</p>
 		<p>
 			Mar–Jul 2024<br>
@@ -72,23 +73,23 @@
 		</p>
 		<p>
 			Jan–Jun 2024<br>
-			Participant at the Research Program <a href="https://thematerialway.com/about" target="_blank" rel="noopener noreferrer">Local Bio-Based Materials </a><br>
-			<a href="https://thematerialway.com/home" target="_blank" rel="noopener noreferrer">The Material Way</a> and <a href="https://naturalmaterialstudio.com" target="_blank" rel="noopener noreferrer">Natural Materials Studio, DK</a>
+			Research Program <a href="https://thematerialway.com/about" target="_blank" rel="noopener noreferrer">Local Bio-Based Materials </a><br>
+			<a href="https://thematerialway.com/home" target="_blank" rel="noopener noreferrer">The Material Way</a> and <a href="https://naturalmaterialstudio.com" target="_blank" rel="noopener noreferrer">Natural Materials Studio</a>, DK
 		</p>
 		<p>
 			2019–2024 <br>
-			Pforzheim University of Design, DE <br>
-			BA Industrial Design
+			BA Industrial Design <br>
+			Pforzheim University of Design, DE
 		</p>
 		<p>
-			Aug 2022–Jan 2023<br>
-			Umeå Institute of Design, SE <br>
-			Exchange studies, BFA Industrial Design
+			Aug 2022–Jan 2023<br> 
+			Exchange studies, BFA Industrial Design<br>
+			Umeå Institute of Design, SE
 		</p>
 		<p>
 			2018<br>
-			Pforzheim University of Design, DE <br>
-			Prestudy Program KATAPULT
+			Prestudy Program KATAPULT <br>
+			Pforzheim University of Design, DE
 		</p>
 	</div><div>
 		<h1>Exhibitions</h1>
@@ -111,18 +112,18 @@
 		</p>
 		<p>
 		Oct–Dec 2025<br>
-		<a href="https://akate.de/future-narratives/" target="_blank" rel="noopener noreferrer">A.K.T., Pforzheim, DE. Future Narratives</a><br>
+		A.K.T., Pforzheim, DE.<a href="https://akate.de/future-narratives/" target="_blank" rel="noopener noreferrer">Future Narratives</a><br>
 		BA Thesis, Bacterial Filamentation
 		</p>
 		<p>
 		Sep 2025 <br>
-		<a href="https://ars.electronica.art/panic/en/view/future-narratives-21438ddb450c81d6adc6ebd1e9ba55f9/" target="_blank" rel="noopener noreferrer">ARS Electronica, Linz, AT.<i> Panic Yes/No</i></a><br>
-		Exhibit: BA Thesis, Bacterial Filamentation
+		ARS Electronica, Linz, AT.<a href="https://ars.electronica.art/panic/en/view/future-narratives-21438ddb450c81d6adc6ebd1e9ba55f9/" target="_blank" rel="noopener noreferrer">Panic Yes/No</a><br>
+		BA Thesis, Bacterial Filamentation
 		</p>
 		<p>
 		Jun 2024<br>
-		3 Days of Design, Copenhagen, DK<br>
-		Work shown: Immaterial Formings
+		<a herf="https://thematerialway.com/exhibitions" target="_blank" rel="noopener noreferrer">3 Days of Design</a>, Copenhagen, DK<br>
+		Project, Immaterial Formings
 		</p>
 		<p></p>
 	</div><div>
