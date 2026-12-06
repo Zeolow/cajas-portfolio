@@ -19,19 +19,20 @@
 		<p>Feel free to reach out with any questions, comments and thoughts you would like to share. I'm happy to hear from you!</p>
 		<p>Caja</p>
 		<p>
+		<br><br>
 		<a href="mailto:caja.peters@googlemail.com">caja.peters@googlemail.com</a><br>
 		<a href="https://www.instagram.com/caja.peters/" target="_blank" rel="noopener noreferrer">Instagram</a>
 	</div>
 	<div>
-		<p>Teaching Assistant in the <a href="https://www.zhdk.ch/en/degree-programmes/design/masters-programme-in-design/ma-design-industrial-design" target="_blank" rel="noopener noreferrer">MA Industrial Design</a> together with <a href="https://www.wintdesignlab.de/projects" target="_blank" rel="noopener noreferrer">WINT Design Lab</a>
+		<p>Teaching Assistant in the <a href="https://www.zhdk.ch/en/degree-programmes/design/masters-programme-in-design/ma-design-industrial-design" target="_blank" rel="noopener noreferrer">MA Industrial Design</a> together with <a href="https://www.wintdesignlab.de/projects" target="_blank" rel="noopener noreferrer">WINT Design Lab</a><br>
 			 Zurich University of Arts, CH</p>
-		<p>Exhibition Organisation and Curation <a href="https://materialarchiv.ch/de/ma:event_63878323-9c52-4069-996e-eb05b114c38a?type=all" target="_blank" rel="noopener noreferrer">What is Material?</a>, and Archiving Work 
+		<p>Exhibition Organisation and Curation <a href="https://materialarchiv.ch/de/ma:event_63878323-9c52-4069-996e-eb05b114c38a?type=all" target="_blank" rel="noopener noreferrer">What is Material?</a>, and Archiving Work <br>
 			Material-Archiv, ZHdK, CH </p>
-		<p>MA Major Industrial Design, Minor in Experimental Interaction & Biological Co-Creation 
+		<p>MA Major Industrial Design, Minor in Experimental Interaction & Biological Co-Creation <br>
 			Zurich University of Arts, CH </p>
-		<p>Digital Communication & Website 
+		<p>Digital Communication & Website <br>
 			Kaufhaus Peters GmbH, DE </p>
-		<p>Intern and Employee in Product Design, Development, and Brand Building 
+		<p>Intern and Employee in Product Design, Development, and Brand Building <br>
 			act‘ble GmbH, DE</p>
 	</div>
 	<div>
