@@ -58,11 +58,11 @@
 			Sep 2024–Jun 2026<br>
 			Zurich University of Arts, CH <br>
 			<a href="https://www.zhdk.ch/en/degree-programmes/design/masters-programme-in-design/ma-design-industrial-design" target="_blank" rel="noopener noreferrer">MA Major Industrial Design</a>, <br>
-			Minor in Experimental Interaction & Biological Co-Creation
+			Minor in Experimental Interaction & <a href="https://material.zhdk.ch" Co-Creation target="_blank" rel="noopener noreferrer">Biological Co-Creation</a>
 		</p>
 		<p>
 			Jun 2025<br>
-			Shared Campus, Summer School <br>
+			Shared Campus, <a href="https://shared-campus.com/summer-school-2026/" target="_blank" rel="noopener noreferrer">Summer School</a><br>
 			"On Extractive Ecologies and Ecological Resonances", GR
 		</p>
 		<p>
@@ -73,7 +73,7 @@
 		<p>
 			Jan–Jun 2024<br>
 			Participant at the Research Program <a href="https://thematerialway.com/about" target="_blank" rel="noopener noreferrer">Local Bio-Based Materials </a><br>
-			The Material Way and Natural Materials Studio, DK
+			<a href="https://thematerialway.com/home" target="_blank" rel="noopener noreferrer">The Material Way</a> and <a href="https://naturalmaterialstudio.com" target="_blank" rel="noopener noreferrer">Natural Materials Studio, DK</a>
 		</p>
 		<p>
 			2019–2024 <br>
@@ -117,12 +117,12 @@
 		<p>
 		Sep 2025 <br>
 		<a href="https://ars.electronica.art/panic/en/view/future-narratives-21438ddb450c81d6adc6ebd1e9ba55f9/" target="_blank" rel="noopener noreferrer">ARS Electronica, Linz, AT.<i> Panic Yes/No</i></a><br>
-		BA Thesis, Bacterial Filamentation
+		Exhibit: BA Thesis, Bacterial Filamentation
 		</p>
 		<p>
 		Jun 2024<br>
 		3 Days of Design, Copenhagen, DK<br>
-		Project, Immaterial Formings
+		Work shown: Immaterial Formings
 		</p>
 		<p></p>
 	</div><div>

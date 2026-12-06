@@ -20,10 +20,10 @@ BIOREGIONAL MATERIALS & PRACTISES
 DESIGN FOR RESILIENCE
 
 Mentored by:
-Lukas Franciszkiewicz
-Rasa Weber
-Lilo Viehweg
-Fiona Raby & Anthony Dunne
+[Lukas Franciszkiewicz](https://frnkwz.de)
+[Rasa Weber](https://www.rasaweber.com)
+[Lilo Viehweg](https://liloviehweg.cargo.site)
+[Fiona Raby & Anthony Dunne](https://dunneandraby.co.uk)
 
 :::
 
@@ -32,25 +32,34 @@ Fiona Raby & Anthony Dunne
 <!-- Add images here, e.g. ![Description](./01.jpg) with 01.jpg in this folder -->
 
 ![Description](./Colloquium_Figma-5.jpg)
+:::
 
+:::images(layout=2)
 ![Description](./Caja2.png)
 ![Description](./Caja4.png)
+:::
 
+:::images(layout=3)
 ![Description](./Felting%20Device-6.jpg)
 ![Description](./Colloquium_Figma-9.jpg)
 ![Description](./Colloquium_Figma-42.jpg)
+:::
 
+:::images(layout=2)
 ![Description](./Colloquium_Figma-4.jpg)
 ![Description](./Caja1.png)
+:::
 
+:::images(layout=4)
 ![Description](./Colloquium_Figma-24.jpg)
 ![Description](./Colloquium_Figma-34.jpg)
 ![Description](./Colloquium_Figma-36.jpg)
 ![Description](./Caja3.png)
+:::
 
+:::images(layout=4)
 ![Description](./tip_felt-tests.png)
 ![Description](./tip_tools-felter01.png)
 ![Description](./tip_tools-washingnet01.png)
 ![Description](./tip_tools-washingnet02.png)
-
 :::
