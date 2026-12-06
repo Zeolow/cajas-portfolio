@@ -22,7 +22,17 @@ html {
 body {
 	margin: 0;
 	padding: var(--gutter);
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
 }
+
+main {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+}
+
 
 img {
 	display: block;

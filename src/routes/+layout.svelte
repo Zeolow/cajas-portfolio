@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { page } from '$app/state';
 	import '@fontsource/inter/400.css';
 	import '#lib/styles/global.css';
 	import favicon from '#lib/assets/favicon.svg';
@@ -22,3 +23,10 @@
 <main>
 	{@render children()}
 </main>
+
+{#if page.route.id == '/'}
+	<footer>
+		<a href="mailto:caja.peters@googlemail.com">caja.peters@googlemail.com</a><br>
+		<a href="https://www.instagram.com/caja.peters/" target="_blank" rel="noopener noreferrer">Instagram</a>
+	</footer>
+{/if}
