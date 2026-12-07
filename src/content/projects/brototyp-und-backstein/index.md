@@ -15,15 +15,15 @@ Displayed here are the beginnings of a database. Potential applications are expl
 These first investigations serve as the foundation to be further developed into a database, analysing dough as a material resource, along with a historical and cultural analysis of bread and dough.
 
 
-[Minor Material, Biological Co-Creation](https://material.zhdk.ch) / Sep 2025 - Jan 2026
-Zurich University of the Arts, CH
+[Minor Material, Biological Co-Creation](https://material.zhdk.ch) / Sep 2025 - Jan 2026<br>
+Zurich University of the Arts, CH<br>
 
-DOUGH AS A RESOURCE
-DATABASE DEVELOPMENT
+DOUGH AS A RESOURCE<br>
+DATABASE DEVELOPMENT<br>
 FABRICATION METHODS
 
-Mentored by:
-Dr. phil. Franziska Müller-Reissmann
+Mentored by:<br>
+Dr. phil. Franziska Müller-Reissmann<br>
 [Andi Wagner](https://andiwagner.de)
 
 

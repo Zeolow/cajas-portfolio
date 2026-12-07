@@ -11,20 +11,23 @@ This project intersects craft and industry, reality and fiction, application and
 In practice, I prototyped a series of tools: a washing net, a picker to loosen the fibres, a needle felting unit and a woollen map. The needle felting tool is clamped to a drill. The drill‘s rotation drives a unit of felting needles that move up and down, into and out of the wool. This approach interlocks the quality of the wool fibre, microbes and nutrients with the sheep, landscapes, people, and regions. With these tools, volumes can be created and replicated through partly automated and partly situated movements, while the varying fibre properties determine the shape and behaviour of the map being felted.
 
 
-Master‘s Thesis / Sep 2025 - Jun 2026 \n
-Zurich University of the Arts, CH \n
-MA Major Industrial Design\n
+Master‘s Thesis / Sep 2025 - Jun 2026<br>
+Zurich University of the Arts, CH<br>
+MA Major Industrial Design
 
 
-TOOL-MAKING\n
-BIOREGIONAL MATERIALS & PRACTISES\n
-DESIGN FOR RESILIENCE\n
+TOOL-MAKING<br>
+BIOREGIONAL MATERIALS & PRACTISES<br>
+DESIGN FOR RESILIENCE
 
-Mentored by:\n
-[Lukas Franciszkiewicz](https://frnkwz.de)\n
-[Rasa Weber](https://www.rasaweber.com)\n
-[Lilo Viehweg](https://liloviehweg.cargo.site)\n
-[Fiona Raby & Anthony Dunne](https://dunneandraby.co.uk)\n
+Mentored by:<br>
+[Lukas Franciszkiewicz](https://frnkwz.de)<br>
+[Rasa Weber](https://www.rasaweber.com)<br>
+[Lilo Viehweg](https://liloviehweg.cargo.site)<br>
+[Fiona Raby & Anthony Dunne](https://dunneandraby.co.uk)<br>
+
+Awarded with:<br>
+[Punch Prize](https://design.zhdk.ch/diplom-2026/punch-prize/), REFRESH x [Swissnex](https://swissnex.org/boston/event/assembly-installation-and-exhibition/), CH<br>
 
 :::
 

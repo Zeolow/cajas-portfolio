@@ -107,7 +107,8 @@
 		</p>
 		<p>
 			Sep 2026<br>
-			Zurich Design Week, CH. <a href="https://2026.designweeks.ch/en/events/2681-material-arguments#newsletter" target="_blank" rel="noopener noreferrer">Material Argumets</a><br>
+			Zurich Design Week, CH. <br>
+			<a href="https://2026.designweeks.ch/en/events/2681-material-arguments#newsletter" target="_blank" rel="noopener noreferrer">Material Argumets</a><br>
 			MA Thesis, Tooling to Regenerate
 		</p>
 		<p>
@@ -118,12 +119,14 @@
 		</p>
 		<p>
 			Oct–Dec 2025<br>
-			A.K.T., Pforzheim, DE.<a href="https://akate.de/future-narratives/" target="_blank" rel="noopener noreferrer"> Future Narratives</a><br>
+			A.K.T., Pforzheim, DE. <br>
+			<a href="https://akate.de/future-narratives/" target="_blank" rel="noopener noreferrer"> Future Narratives</a><br>
 			BA Thesis, Bacterial Filamentation
 		</p>
 		<p>
 			Sep 2025 <br>
-			ARS Electronica, Linz, AT.<a href="https://ars.electronica.art/panic/en/view/future-narratives-21438ddb450c81d6adc6ebd1e9ba55f9/" target="_blank" rel="noopener noreferrer"> Panic Yes/No</a><br>
+			ARS Electronica, Linz, AT. <br>
+			<a href="https://ars.electronica.art/panic/en/view/future-narratives-21438ddb450c81d6adc6ebd1e9ba55f9/" target="_blank" rel="noopener noreferrer"> Panic Yes/No</a><br>
 			BA Thesis, Bacterial Filamentation
 		</p>
 		<p>
@@ -136,7 +139,8 @@
 		<h1>Awards</h1>
 		<p>
 			Jun 2026<br>
-			<a href="https://design.zhdk.ch/diplom-2026/punch-prize/" target="_blank" rel="noopener noreferrer">REFRESH x Punch Prize</a><br>
+			<a href="https://design.zhdk.ch/diplom-2026/punch-prize/" target="_blank" rel="noopener noreferrer">Punch Prize</a><br>
+			REFRESH x <a href="https://swissnex.org/boston/event/assembly-installation-and-exhibition/" target="_blank" rel="noopener noreferrer">Swissnex</a><br>
 			MA Thesis, Tooling to Regenerate
 		</p>
 		<p>

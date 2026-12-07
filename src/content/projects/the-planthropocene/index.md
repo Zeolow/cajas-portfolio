@@ -13,16 +13,16 @@ This project is centered around forecasting techniques, finding weak signals, an
 The Planthropocene necessitates a fundamental rethinking of landscapes and agricultural practices. This means that human food security will depend entirely on the emotional and physical state of Earth‘s fauna. Humans would serve as the main caretakers and follow the plants calls on how to keep their ecosystems in balance. The change of human non-human relations would essentially influence the human in its behaviour and appearance.“
 
 
-Short Project / Jun 2025
-Zurich University of the Arts, CH
+Short Project / Jun 2025<br>
+Zurich University of the Arts, CH<br>
 MA Major Industrial Design x Trends & Identity
 
-WORLD BUILDING
-DIEGETIC PROTOTYPING
+WORLD BUILDING<br>
+DIEGETIC PROTOTYPING<br>
 TREND FORECASTING
 
-Mentored by:
-[Lukas Franciszkiewicz](https://frnkwz.de)
+Mentored by:<br>
+[Lukas Franciszkiewicz](https://frnkwz.de)<br>
 Priscille Jotzu
 
 In collaboration with Brenda Offe

@@ -13,19 +13,19 @@ In an automated process, a yarn-like filament made from bacterial cellulose is f
 Re-imagining the production of textile fibres by fermenting cellulose from bacteria in order to reduce reliance on monocultures, deforestation and oil production. A machine is built to automately filament bacterial cellulose in a micro-scale, and envision the scalability of the biofabrication.
 
 
-Bachelor‘s Thesis / Oct 2024 - Feb 2024
+Bachelor‘s Thesis / Oct 2024 - Feb 2024<br>
 Pforzheim School of Design, Germany
 
-BIOFABRICATION
-BACTERIAL WEAVING
+BIOFABRICATION<br>
+BACTERIAL WEAVING<br>
 BIOLOGICAL CO-CREATION
 
-Mentored by:
-Prof. Simone Sommer
+Mentored by:<br>
+Prof. Simone Sommer<br>
 Prof. Manuel Aydt
 
-Awarded with:
-Förderpreis, Rolf-Scheuermann-Stiftung, DE
+Awarded with:<br>
+Förderpreis, Rolf-Scheuermann-Stiftung, DE<br>
 Research Excellence Award, Institute for Applied Sciences, DE
 
 :::

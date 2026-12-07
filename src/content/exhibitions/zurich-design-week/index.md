@@ -12,8 +12,8 @@ The students address the interconnections inherent in a material even before any
 
 Upon closer inspection, it becomes clear that the material itself has just as much influence on what is considered valuable as the system that makes these classifications – shaped by everything a material embodies, such as its origin and its processing. None of the projects proposes a ready-made solution, but they are more than mere questions. They’re arguments for a different way of practicing design.
 
-Special thanks to: \n
-Christian Kägi & [QWSTION](http://www.qwstion.com/)\n
+Special thanks to:<br>
+Christian Kägi & [QWSTION](http://www.qwstion.com/)<br>
 [Lukas Franciszkiewicz](https://frnkwz.de) & ZHdK MA Major Industrial Design
 :::
 
