@@ -139,8 +139,8 @@
 		<h1>Awards</h1>
 		<p>
 			Jun 2026<br>
-			<a href="https://design.zhdk.ch/diplom-2026/punch-prize/" target="_blank" rel="noopener noreferrer">Punch Prize</a><br>
-			REFRESH x <a href="https://swissnex.org/boston/event/assembly-installation-and-exhibition/" target="_blank" rel="noopener noreferrer">Swissnex</a><br>
+			<a href="https://design.zhdk.ch/diplom-2026/punch-prize/" target="_blank" rel="noopener noreferrer">REFRESH x Punch Prize</a><br>
+			A collaboration between <a href="https://refresh.zhdk.ch/" target="_blank" rel="noopener noreferrer">REFRESH</a> and <a href="https://swissnex.org/boston/event/assembly-installation-and-exhibition/" target="_blank" rel="noopener noreferrer">Swissnex</a><br>
 			MA Thesis, Tooling to Regenerate
 		</p>
 		<p>

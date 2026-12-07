@@ -15,6 +15,10 @@ Yasmina Kupferschmid mit «No Longer», BA Major Game Design<br>
 Brendan Strickler mit «RE:PACK», BA Major Industrial Design<br>
 Tim Frei mit «Wasserstand», BA Major Industrial Design (Honorable Mention)
 
+A special thank you to:
+Maike Thies
+Mark Streit
+
 :::
 
 :::images

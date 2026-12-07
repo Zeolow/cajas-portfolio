@@ -25,7 +25,8 @@
 			 Zurich University of Arts, CH</p>
 		<p>Exhibition Organisation and Curation <a href="https://materialarchiv.ch/de/ma:event_63878323-9c52-4069-996e-eb05b114c38a?type=all" target="_blank" rel="noopener noreferrer">What is Material?</a>, and Archiving Work <br>
 			Material-Archiv, ZHdK, CH </p>
-		<p>MA Major Industrial Design, Minor in Experimental Interaction & <a href="https://material.zhdk.ch" target="_blank" rel="noopener noreferrer">Biological Co-Creation</a><br>
+		<p>MA Major Industrial Design, <br>
+			Minor in Experimental Interaction & <a href="https://material.zhdk.ch" target="_blank" rel="noopener noreferrer">Biological Co-Creation</a><br>
 			Zurich University of Arts, CH </p>
 		<p>Digital Communication & Website <br>
 			Kaufhaus Peters GmbH, DE </p>
