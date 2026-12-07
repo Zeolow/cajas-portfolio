@@ -16,6 +16,7 @@ The results were exhibited during the 3Days of Design in Copenhagen.
 
 Later this project became part of a course on curation, led by Matylda Krzykowski and was exhibited during the yearly WIP Show of the MA Industrial Design at the Zurich University of Arts, CH.
 
+<br>
 
 Material Studies [Local Bio-Based Materials](https://thematerialway.com/exhibitions) / Jan–Jun 2024<br>
 The Material Way, Copenhagn, DK
@@ -23,6 +24,7 @@ The Material Way, Copenhagn, DK
 Mentored by:<br>
 [Bonnie Hvillum](https://naturalmaterialstudio.com/info)
 
+<br>
 
 [Scenography Course](https://industrialdesign.zhdk.ch/studium/ma-major-kurse/3-semester/wip-show/) / Dec 2024<br>
 Zurich University of the Arts, CH
@@ -30,6 +32,7 @@ Zurich University of the Arts, CH
 Mentored by:<br>
 [Matylda Krzykowski](https://matyldakrzykowski.com)
 
+<br>
 
 DECONSTRUCTION OF SUPPLY CHAINS<br>
 PROCESSING BIOPLASTICS INDUSTRIALLY<br>
@@ -45,7 +48,7 @@ ATTUNED PRACTISES
 
 :::images(layout=2)
 ![Description](./if_04.JPG)
-![Description](./if_01.JPG)
+![Description](./_DSC3899.jpg)
 :::
 
 :::images(layout=2)
@@ -54,11 +57,13 @@ ATTUNED PRACTISES
 :::
 
 :::images(layout=2)
+![Description](./if_resources-graph.png)
+![Description](./if_resources-list.png)
+:::
+
+:::images(layout=2)
 ![Description](./if_exhibition-3daysofdesign.JPG)
 ![Description](./if_exhibition-zhdk.JPG)
 :::
 
-:::images(layout=2)
-![Description](./if_resources-graph.png)
-![Description](./if_resources-list.png)
-:::
+

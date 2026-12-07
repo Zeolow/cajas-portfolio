@@ -12,6 +12,7 @@ This project is centered around forecasting techniques, finding weak signals, an
 
 The Planthropocene necessitates a fundamental rethinking of landscapes and agricultural practices. This means that human food security will depend entirely on the emotional and physical state of Earth‘s fauna. Humans would serve as the main caretakers and follow the plants calls on how to keep their ecosystems in balance. The change of human non-human relations would essentially influence the human in its behaviour and appearance.“
 
+<br>
 
 Short Project / Jun 2025<br>
 Zurich University of the Arts, CH<br>
