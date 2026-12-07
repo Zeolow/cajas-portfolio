@@ -10,6 +10,7 @@ The [REFRESH x Punch Prize](https://design.zhdk.ch/diplom-2026/punch-prize/) is 
 
 The winning projects were showcased at "Assembly" as part of an exhibition and platform by Swissnex Boston and New York, during the Climate Week in New York.
 
+<br>
 
 Sep 2026
 

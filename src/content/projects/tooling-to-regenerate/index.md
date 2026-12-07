@@ -34,7 +34,6 @@ Awarded with:<br>
 :::
 
 :::images
-
 <!-- Add images here, e.g. ![Description](./01.jpg) with 01.jpg in this folder -->
 :::figure[Photo: Tjard Tensfeldt]
 ![Description](./Colloquium_Figma-5.jpg)
@@ -51,21 +50,37 @@ Awarded with:<br>
 :::
 
 :::images(layout=3)
-:::figure[Photo: Tjard Tensfeldt] ![Description](./Felting%20Device-6.jpg) :::
-:::figure[Photo: Franziska Kerber] ![Description](./Colloquium_Figma-9.jpg) :::
-:::figure[Photo: Tjard Tensfeldt] ![Description](./Colloquium_Figma-42.jpg) :::
+:::figure[Photo: Tjard Tensfeldt] 
+![Description](./Felting%20Device-6.jpg) 
+:::
+:::figure[Photo: Franziska Kerber] 
+![Description](./Colloquium_Figma-9.jpg) 
+:::
+:::figure[Photo: Tjard Tensfeldt] 
+![Description](./Colloquium_Figma-42.jpg) 
+:::
 :::
 
 :::images(layout=2)
-:::figure[Photo: Tjard Tensfeldt] ![Description](./Colloquium_Figma-4.jpg):::
-:::figure[Photo: Tjard Tensfeldt]![Description](./Caja1.png):::
+:::figure[Photo: Tjard Tensfeldt] 
+![Description](./Colloquium_Figma-4.jpg)
+:::
+:::figure[Photo: Tjard Tensfeldt]
+![Description](./Caja1.png)
+:::
 :::
 
-:::images(layout=4)
+:::images(layout=2)
 ![Description](./Colloquium_Figma-24.jpg)
-:::figure[Photo: Franziska Kerber]![Description](./Colloquium_Figma-34.jpg):::
-:::figure[Photo: Tjard Tensfeldt]![Description](./Colloquium_Figma-36.jpg):::
-:::figure[Photo: Tjard Tensfeldt]![Description](./Caja3.png):::
+:::figure[Photo: Franziska Kerber]
+![Description](./Colloquium_Figma-34.jpg)
+:::
+:::figure[Photo: Tjard Tensfeldt]
+![Description](./Colloquium_Figma-36.jpg)
+:::
+:::figure[Photo: Tjard Tensfeldt]
+![Description](./Caja3.png)
+:::
 :::
 
 :::images(layout=4)

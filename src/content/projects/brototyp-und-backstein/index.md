@@ -48,6 +48,10 @@ Dr. phil. Franziska Müller-Reissmann<br>
 :::
 
 :::images(layout=2)
+:::figure[Photo: Tjard Tensfeldt]
 ![Description](./Brototypen-25.jpg)
+:::
+:::figure[Photo: Tjard Tensfeldt]
 ![Description](./Brototypen-35.jpg)
+:::
 :::

@@ -12,6 +12,7 @@ The students address the interconnections inherent in a material even before any
 
 Upon closer inspection, it becomes clear that the material itself has just as much influence on what is considered valuable as the system that makes these classifications – shaped by everything a material embodies, such as its origin and its processing. None of the projects proposes a ready-made solution, but they are more than mere questions. They’re arguments for a different way of practicing design.
 
+<br>
 
 Sept 2026
 
@@ -22,15 +23,21 @@ Christian Kägi & [QWSTION](http://www.qwstion.com/)<br>
 
 :::images
 <!-- Add images here, e.g. ![Description](./01.jpg) with 01.jpg in this folder -->
+:::figure[Photo: Nora Dal Cero]
 ![Description](./ZHDK_Material_Arguments@Nora_Dal_Cero_1.jpg)
+:::
 :::
 
 :::images(layout=2)
+:::figure[Photo: Nora Dal Cero]
 ![Description](./_K6A8682.jpg)
+:::figure[Photo: Nora Dal Cero]
 ![Description](./_K6A8678.jpg)
 :::
 
 :::images(layout=2)
+:::figure[Photo: Sebastian Kommer]
 ![Description](./Material_Arguments_Eröffnung_1.jpg)
+:::figure[Photo: Nora Dal Cero]
 ![Description](./ZHDK_Material_Arguments@Nora_Dal_Cero_5.jpg)
 :::

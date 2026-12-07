@@ -30,22 +30,35 @@ In Collaboration with [Franziska Kerber](https://www.instagram.com/kerber.franzi
 :::images
 <!-- Add images here, e.g. ![Description](./01.jpg) with 01.jpg in this folder -->
 
-:::figure[Photo: Tjard Tensfeldt]![description](./Frame%208.png):::
+:::figure[Photo: Tjard Tensfeldt]
+![description](./Frame%208.png)
+:::
 :::
 
 :::
 
 :::images(layout=2)
-:::figure[Photo: Tjard Tensfeldt]![description](./wr_woolandresin02.jpg):::
-:::figure[Photo: Tjard Tensfeldt]![description](./wr_woolandresin03.jpg):::
+:::figure[Photo: Tjard Tensfeldt]
+![description](./wr_woolandresin02.jpg)
+:::
+:::figure[Photo: Tjard Tensfeldt]
+![description](./wr_woolandresin03.jpg)
+:::
 :::
 
 :::images(layout=2)
-:::figure[Photo: Tjard Tensfeldt]![description](./wr_woolthroughresin01.jpg):::
-:::figure[Photo: Tjard Tensfeldt]![description](./wr_woolthroughresin03.jpg):::
+:::figure[Photo: Tjard Tensfeldt]
+![description](./wr_woolthroughresin01.jpg)
+:::
+:::figure[Photo: Tjard Tensfeldt]
+![description](./wr_woolthroughresin03.jpg)
+:::
 :::
 
 :::images(layout=2)
-:::figure[Photo: Tjard Tensfeldt]![description](./wr_woolandresin02.jpg):::
-:::figure[Photo: Tjard Tensfeldt]![description](./wr_woolandresin03.jpg):::
+:::figure[Photo: Tjard Tensfeldt]
+![description](./wr_woolandresin02.jpg)
+:::
+:::figure[Photo: Tjard Tensfeldt]
+![description](./wr_woolandresin03.jpg):::
 :::

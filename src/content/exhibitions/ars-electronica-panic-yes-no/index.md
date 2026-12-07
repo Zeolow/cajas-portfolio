@@ -12,6 +12,7 @@ In a time of profound upheaval, questions surrounding the role of humans in rela
 
 The exhibition approached these pressing issues with an open, interdisciplinary perspective. Students from different design disciplines came together to create a panorama of visions, prototypes, and narratives. Students and projects questioned existing systems, envision alternative futures, and create spaces for discussion, disruption, and inspiration. 
 
+<br>
 
 Sep 2025
 
@@ -31,10 +32,16 @@ School of Design, Pforzheim University
 :::images
 
 <!-- Add images here, e.g. ![Description](./01.jpg) with 01.jpg in this folder -->
+:::figure[Photo: HS PF]
 ![Description](./PHOTO-2025-09-04-18-44-43%202.jpg)
+:::
 :::
 
 :::images(layout=2)
+:::figure[Photo: HS PF]
 ![Description](./PHOTO-2025-09-04-18-44-43.jpg)
+:::
+:::figure[Photo: HS PF]
 ![Description](./PHOTO-2025-09-04-18-44-42.jpg)
+:::
 :::

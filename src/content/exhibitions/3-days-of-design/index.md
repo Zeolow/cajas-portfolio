@@ -9,6 +9,7 @@ During 3daysofdesign, The Material Way presentd bio-based objects & materials cr
 
 As a participant of the Local Bio-Based program, my project "Immaterial Formings" was exhibited.
 
+<br>
 
 Jun 2024
 

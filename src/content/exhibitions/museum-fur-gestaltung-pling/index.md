@@ -12,6 +12,7 @@ As part of the exhibition, Victoria Papagni, Luca Somm and I presented our proje
 
 Shaking Tree Memories is an interactive installation using contact speakers to transform a tree stump into a resonant storyteller. Through a Pure Data sketch, it plays audio recordings of the moments of tree cuttings driven by deforestation in order to free land for agricultural practices. By modulating the frequency and intensity of the field recordings according to different future scenarios, we invite participants to hear, feel, and reflect on the impact they have on the speed of deforestation. In a short movie, statistics and actionable steps to reduce tree loss will be presented to empower the audience.
 
+<br>
 
 May–Sep 2026
 
