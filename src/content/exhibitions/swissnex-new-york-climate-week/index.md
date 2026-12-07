@@ -27,6 +27,7 @@ Mark Streit
 :::figure[Photo: Swissnex]
 ![Description](./swsnx-clmt-233_55557464964_o.jpg)
 :::
+
 :::figure[Photo: Jane De Weerth]
 ![Description](./e06255f0-5c21-4c12-90f8-96c384f3bb88.jpg)
 :::
@@ -36,6 +37,9 @@ Mark Streit
 :::images(layout=2)
 :::figure[Photo: Swissnex]
 ![Description](./swsnx-clmt-254_55557696455_o.jpg)
+:::
+
 :::figure[Photo: David Jäggi]
 ![Description](./zhdk-design-punchprize_david-jäggi.jpg)
+:::
 :::
