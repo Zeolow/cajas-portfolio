@@ -1,7 +1,7 @@
 ---
 title: "Museum für Gestaltung, Zürich CH. Pling! Sound and Design"
 # Higher numbers are listed first (header and main page).
-order: 30
+order: 40
 ---
 
 :::intro

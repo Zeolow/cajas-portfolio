@@ -1,7 +1,7 @@
 ---
 title: "Immaterial Formings"
 # Higher numbers are listed first (header and main page).
-order: 60
+order: 20
 ---
 
 :::intro

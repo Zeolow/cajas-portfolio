@@ -1,7 +1,7 @@
 ---
 title: "ARS Electronica, Linz, AT. Panic Yes/No"
 # Higher numbers are listed first (header and main page).
-order: 40
+order: 30
 ---
 
 :::intro

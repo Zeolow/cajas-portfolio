@@ -1,7 +1,7 @@
 ---
 title: "Swissnex, New York Climate Week. Assembly. Speaker and Exhibitor"
 # Higher numbers are listed first (header and main page).
-order: 10
+order: 60
 ---
 
 :::intro

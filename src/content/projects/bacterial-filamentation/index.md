@@ -1,7 +1,7 @@
 ---
 title: "Bacterial Filamentation"
 # Higher numbers are listed first (header and main page).
-order: 50
+order: 30
 ---
 
 :::intro

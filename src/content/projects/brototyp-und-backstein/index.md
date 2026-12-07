@@ -1,7 +1,7 @@
 ---
 title: "Brototyp & Backstein"
 # Higher numbers are listed first (header and main page).
-order: 30
+order: 50
 ---
 
 :::intro

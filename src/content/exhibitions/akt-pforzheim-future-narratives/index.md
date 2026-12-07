@@ -1,7 +1,7 @@
 ---
 title: "A.K.T., Pforzheim, DE. Future Narratives"
 # Higher numbers are listed first (header and main page).
-order: 50
+order: 20
 ---
 
 :::intro

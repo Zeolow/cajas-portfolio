@@ -1,7 +1,7 @@
 ---
 title: "The Planthropocene"
 # Higher numbers are listed first (header and main page).
-order: 70
+order: 10
 ---
 
 :::intro

@@ -1,7 +1,7 @@
 ---
 title: "Was ist Material?/What is Material?"
 # Higher numbers are listed first (header and main page).
-order: 10
+order: 80
 ---
 
 :::intro

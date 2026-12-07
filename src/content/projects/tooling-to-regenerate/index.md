@@ -1,7 +1,7 @@
 ---
 title: "Tooling to Regenerate"
 # Higher numbers are listed first (header and main page).
-order: 20
+order: 70
 ---
 
 :::intro

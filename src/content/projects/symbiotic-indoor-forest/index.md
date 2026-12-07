@@ -1,7 +1,7 @@
 ---
 title: "Symbiotic Indoor Forest"
 # Higher numbers are listed first (header and main page).
-order: 20
+order: 05
 ---
 
 :::intro
