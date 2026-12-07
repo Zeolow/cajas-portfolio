@@ -1,7 +1,7 @@
 ---
 title: "Brototyp & Backstein"
 # Higher numbers are listed first (header and main page).
-order: 70
+order: 30
 ---
 
 :::intro
@@ -15,7 +15,7 @@ Displayed here are the beginnings of a database. Potential applications are expl
 These first investigations serve as the foundation to be further developed into a database, analysing dough as a material resource, along with a historical and cultural analysis of bread and dough.
 
 
-[Minor Material, Biological Co-Creation](https://material.zhdk.ch) / Sep 2025 - Jan 2026<br>
+[Minor Material, Biological Co-Creation](https://material.zhdk.ch) / Sep 2025-Jan 2026<br>
 Zurich University of the Arts, CH<br>
 
 DOUGH AS A RESOURCE<br>

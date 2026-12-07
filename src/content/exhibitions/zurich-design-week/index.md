@@ -1,7 +1,7 @@
 ---
 title: "Zurich Design Week. Material Argumets"
 # Higher numbers are listed first (header and main page).
-order: 50
+order: 20
 ---
 
 :::intro
@@ -11,6 +11,8 @@ order: 50
 The students address the interconnections inherent in a material even before anyone designs anything. Caja Peters redefines wool not as an industrial product but as a multispecies material. Micha Baggenstos reimagines the assembly line using 3D-printed clay appliances made from discarded electronics. Sebastian Kommer traces how aluminum became intertwined with ideas of progress, while questioning the assumptions embedded in its industrial image.
 
 Upon closer inspection, it becomes clear that the material itself has just as much influence on what is considered valuable as the system that makes these classifications – shaped by everything a material embodies, such as its origin and its processing. None of the projects proposes a ready-made solution, but they are more than mere questions. They’re arguments for a different way of practicing design.
+
+Sept 2026
 
 Special thanks to:<br>
 Christian Kägi & [QWSTION](http://www.qwstion.com/)<br>

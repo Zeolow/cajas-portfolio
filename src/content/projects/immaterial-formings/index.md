@@ -1,7 +1,7 @@
 ---
 title: "Immaterial Formings"
 # Higher numbers are listed first (header and main page).
-order: 40
+order: 60
 ---
 
 :::intro
@@ -17,7 +17,7 @@ The results were exhibited during the 3Days of Design in Copenhagen.
 Later this project became part of a course on curation, led by Matylda Krzykowski and was exhibited during the yearly WIP Show of the MA Industrial Design at the Zurich University of Arts, CH.
 
 
-Material Studies [Local Bio-Based Materials](https://thematerialway.com/exhibitions) / Jan — Jun 2024<br>
+Material Studies [Local Bio-Based Materials](https://thematerialway.com/exhibitions) / Jan–Jun 2024<br>
 The Material Way, Copenhagn, DK
 
 Mentored by:<br>

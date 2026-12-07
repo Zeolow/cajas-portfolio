@@ -1,12 +1,14 @@
 ---
-title: "The Common Wardrobe"
+title: "Was ist Material?/What is Material?"
 # Higher numbers are listed first (header and main page).
 order: 10
 ---
 
 :::intro
 
-Introduction text.
+CURATION & CONCEPT
+REALISATION
+MANAGEMENT
 
 :::
 

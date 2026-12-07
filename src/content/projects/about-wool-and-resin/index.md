@@ -1,7 +1,7 @@
 ---
 title: "About Wool & Resin"
 # Higher numbers are listed first (header and main page).
-order: 60
+order: 40
 ---
 
 :::intro

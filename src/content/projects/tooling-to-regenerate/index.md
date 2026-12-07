@@ -1,7 +1,7 @@
 ---
 title: "Tooling to Regenerate"
 # Higher numbers are listed first (header and main page).
-order: 80
+order: 20
 ---
 
 :::intro
@@ -11,7 +11,7 @@ This project intersects craft and industry, reality and fiction, application and
 In practice, I prototyped a series of tools: a washing net, a picker to loosen the fibres, a needle felting unit and a woollen map. The needle felting tool is clamped to a drill. The drill‘s rotation drives a unit of felting needles that move up and down, into and out of the wool. This approach interlocks the quality of the wool fibre, microbes and nutrients with the sheep, landscapes, people, and regions. With these tools, volumes can be created and replicated through partly automated and partly situated movements, while the varying fibre properties determine the shape and behaviour of the map being felted.
 
 
-Master‘s Thesis / Sep 2025 - Jun 2026<br>
+Master‘s Thesis / Sep 2025-Jun 2026<br>
 Zurich University of the Arts, CH<br>
 MA Major Industrial Design
 
