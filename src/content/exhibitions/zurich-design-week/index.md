@@ -31,13 +31,17 @@ Christian Kägi & [QWSTION](http://www.qwstion.com/)<br>
 :::images(layout=2)
 :::figure[Photo: Nora Dal Cero]
 ![Description](./_K6A8682.jpg)
+:::
 :::figure[Photo: Nora Dal Cero]
 ![Description](./_K6A8678.jpg)
+:::
 :::
 
 :::images(layout=2)
 :::figure[Photo: Sebastian Kommer]
 ![Description](./Material_Arguments_Eröffnung_1.jpg)
+:::
 :::figure[Photo: Nora Dal Cero]
 ![Description](./ZHDK_Material_Arguments@Nora_Dal_Cero_5.jpg)
+:::
 :::

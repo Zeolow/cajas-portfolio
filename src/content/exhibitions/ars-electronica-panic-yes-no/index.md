@@ -16,15 +16,15 @@ The exhibition approached these pressing issues with an open, interdisciplinary 
 
 Sep 2025
 
-Further exhibitors:
-Clara Emmerling: Residuum.
-Felicitas Ferch: From Gesture to Object.
-Fangbo Han: Music in Motion.
+Further exhibitors:<br>
+Clara Emmerling: Residuum.<br>
+Felicitas Ferch: From Gesture to Object.<br>
+Fangbo Han: Music in Motion.<br>
 Johanna Heilig, Ann-Sophie Lutter, Sanika Karandikar, Daniel Cruz, Arthur Hann: To all the Fairy Tales which were told and will be told.
 
-Special Thanks to:
-Prof. Dr.-Ing. Steffen Reichert
-Dipl.-Des. Dagmar Korintenberg
+Special thanks to:<br>
+Prof. Dr.-Ing. Steffen Reichert<br>
+Dipl.-Des. Dagmar Korintenberg<br>
 School of Design, Pforzheim University
 
 :::

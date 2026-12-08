@@ -23,18 +23,13 @@ Mentored by:<br>
 Felix Rasehorn and Robin Hoske
 
 In Collaboration with [Franziska Kerber](https://www.instagram.com/kerber.franziska/) and [Tjard Tensfeldt](https://tjard-tensfeldt.de)
-
-
 :::
 
 :::images
 <!-- Add images here, e.g. ![Description](./01.jpg) with 01.jpg in this folder -->
-
 :::figure[Photo: Tjard Tensfeldt]
 ![description](./Frame%208.png)
 :::
-:::
-
 :::
 
 :::images(layout=2)
@@ -60,5 +55,6 @@ In Collaboration with [Franziska Kerber](https://www.instagram.com/kerber.franzi
 ![description](./wr_woolandresin02.jpg)
 :::
 :::figure[Photo: Tjard Tensfeldt]
-![description](./wr_woolandresin03.jpg):::
+![description](./wr_woolandresin03.jpg)
+:::
 :::

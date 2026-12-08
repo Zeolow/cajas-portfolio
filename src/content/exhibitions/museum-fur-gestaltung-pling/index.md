@@ -16,15 +16,15 @@ Shaking Tree Memories is an interactive installation using contact speakers to t
 
 May–Sep 2026
 
-In collaboration with:
-Victoria Papagni
+In collaboration with:<br>
+Victoria Papagni<br>
 Luca Somm 
 
-Mentored by: 
+Mentored by: <br>
 Luke Franzke
 
-Thank you to: 
-Meret Ernst, Curatot
+Thank you to:<br> 
+Meret Ernst, Curator<br>
 Luka Franzke
 
 :::

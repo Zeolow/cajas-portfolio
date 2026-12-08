@@ -13,9 +13,9 @@ As a participant of the Local Bio-Based program, my project "Immaterial Formings
 
 Jun 2024
 
-Special Thanks to:
-Bonnie Hvillum, [Natural Material Studio](https://naturalmaterialstudio.com/)
-Sofia Wetterslev, [Natural Material Studio](https://naturalmaterialstudio.com/)
+Special Thanks to:<br>
+Bonnie Hvillum, [Natural Material Studio](https://naturalmaterialstudio.com/)<br>
+Sofia Wetterslev, [Natural Material Studio](https://naturalmaterialstudio.com/)<br>
 Rita Trindad, [The Material Way](https://thematerialway.com/info)
 
 
